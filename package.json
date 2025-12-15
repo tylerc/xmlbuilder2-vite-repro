@@ -1,0 +1,16 @@
+{
+  "name": "xmlbuilder2-vite-repro",
+  "private": true,
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite"
+  },
+  "author": "Tyler Church",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "vite": "^7.3.0",
+    "xmlbuilder2": "^4.0.3"
+  }
+}

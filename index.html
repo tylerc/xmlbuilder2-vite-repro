@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Can we import xmlbuilder2?</title>
+  </head>
+  <body>
+    <h1>Can we import xmlbuilder2?</h1>
+    <h2>No (see DevTools for error)</h2>
+    <script type="module">
+      import { create } from "xmlbuilder2";
+      console.log(create);
+      document.querySelector("h2").innerText = "Yes";
+    </script>
+  </body>
+</html>
